@@ -176,11 +176,13 @@ The debug APK is written to `frontend/android/app/build/outputs/apk/debug/app-de
 Android and Windows have separate databases, version numbers, signing keys, histories, and release schedules. ESQ is the compatibility boundary; optional LAN sync carries only permitted study records. Android document import and AI labeling run on the device and depend on device resources and the configured model service.
 
 <a id="sponsor"></a>
-<h2><img src="docs/assets/fastai-icon.png" alt="FastAI icon" height="40" valign="middle"> FastAI model sponsor<br><sub><sup>Free access does not mean development is free. Thanks to FastAI for keeping the features open to every user.</sup></sub></h2>
+<h2><img src="docs/assets/fastai-icon.png" alt="FastAI icon" height="40" valign="middle"> FastAI model sponsor</h2>
 
-If you are looking for a stable, affordable AI model relay, try [FastAI](https://www.fastaitoken.com/register?aff=BF9KNKFHX725&promo=WSSFK&utm=android-english-multiple-choice-practice-machine). It offers flagship models from DeepSeek, GLM, Kimi, GPT, Claude, Grok, and others, plus image and video generation models. Its domestic-model groups run on large-provider self-hosted deployments with low latency and high cache hit rates, and new accounts receive $3 in trial credit.
+[FastAI](https://www.fastaitoken.com/register?aff=BF9KNKFHX725&promo=WSSFK&utm=android-english-multiple-choice-practice-machine) provides an AI model gateway with models including DeepSeek, GLM, Kimi, GPT, and Claude, plus image and video generation. The provider describes its Chinese-model groups as self-hosted deployments and advertises US$3 in trial credit on registration.
 
-This project uses models provided by FastAI during development. Registering or topping up through the link below earns the author a referral credit that supports continued maintenance. <a href="https://www.fastaitoken.com/register?aff=BF9KNKFHX725&amp;promo=WSSFK&amp;utm=android-english-multiple-choice-practice-machine"><img src="docs/assets/fastai-register.svg" alt="FastAI sign up" height="18"></a>
+The author receives referral compensation when you register or purchase through the links above. This supports project maintenance.
+
+<a href="https://www.fastaitoken.com/register?aff=BF9KNKFHX725&amp;promo=WSSFK&amp;utm=android-english-multiple-choice-practice-machine"><img src="docs/assets/fastai-register.svg" alt="FastAI sign up" height="18"></a>
 
 <a id="support"></a>
 <h2>Support this project<br><sub><sup>If it saved you some time organising question banks, you can buy the author a coffee.</sup></sub></h2>
